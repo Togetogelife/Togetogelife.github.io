@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://togetoge.cc/geng-hao-de-renqi/",
+            "url": "https://togetoge.cc/geng-hao-de-renqi/",
+            "title": "更好的人（七）",
+            "summary": "<p data-pm-slice=\"1 1 []\">這週來寫點比較輕鬆的東西。</p>\n<p><a href=\"https://togetoge.cc/he-wei-wu-ci-you-ci/\" target=\"_blank\" rel=\"noopener noreferrer\">川崎第一女團無刺有刺</a>每週二晚上 11:30（日本時間）固定在 <a href=\"https://www.interfm.co.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">interfm 電台</a>主持廣播節目（<a href=\"https://togeradi-interfm.bitfan.id/\" target=\"_blank\" rel=\"noopener noreferrer\">節目頁面</a>）。</p>\n",
+            "author": {
+                "name": "SYM"
+            },
+            "tags": [
+                   "隨筆文章"
+            ],
+            "date_published": "2026-12-02T23:01:02+09:00",
+            "date_modified": "2026-12-02T23:08:52+09:00"
+        },
+        {
             "id": "https://togetoge.cc/yi-wai/",
             "url": "https://togetoge.cc/yi-wai/",
             "title": "意外",
@@ -136,20 +150,6 @@
             ],
             "date_published": "2026-10-31T23:43:34+09:00",
             "date_modified": "2026-10-31T23:52:44+09:00"
-        },
-        {
-            "id": "https://togetoge.cc/geng-hao-de-rener/",
-            "url": "https://togetoge.cc/geng-hao-de-rener/",
-            "title": "更好的人（二）",
-            "summary": "<p>筆者受到一個老套的觀念「Identity-based habits （以身分認同為基礎的行為改變／習慣建立）」的啟發，將它依照自己的理解拆成兩個部分實踐之後，在體重控制上得到了相當可觀的成效。</p>\n",
-            "author": {
-                "name": "SYM"
-            },
-            "tags": [
-                   "隨筆文章"
-            ],
-            "date_published": "2026-10-28T16:52:48+09:00",
-            "date_modified": "2026-10-29T21:29:26+09:00"
         }
     ]
 }

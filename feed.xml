@@ -3,12 +3,31 @@
     <title>點擊此處返回首頁</title>
     <link href="https://togetoge.cc/feed.xml" rel="self" />
     <link href="https://togetoge.cc" />
-    <updated>2026-12-01T20:50:07+09:00</updated>
+    <updated>2026-12-02T23:08:52+09:00</updated>
     <author>
         <name>SYM</name>
     </author>
     <id>https://togetoge.cc</id>
 
+    <entry>
+        <title>更好的人（七）</title>
+        <author>
+            <name>SYM</name>
+        </author>
+        <link href="https://togetoge.cc/geng-hao-de-renqi/"/>
+        <id>https://togetoge.cc/geng-hao-de-renqi/</id>
+            <category term="隨筆文章"/>
+
+        <updated>2026-12-02T23:01:02+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p data-pm-slice="1 1 []">這週來寫點比較輕鬆的東西。</p>
+<p><a href="https://togetoge.cc/he-wei-wu-ci-you-ci/" target="_blank" rel="noopener noreferrer">川崎第一女團無刺有刺</a>每週二晚上 11:30（日本時間）固定在 <a href="https://www.interfm.co.jp/" target="_blank" rel="noopener noreferrer">interfm 電台</a>主持廣播節目（<a href="https://togeradi-interfm.bitfan.id/" target="_blank" rel="noopener noreferrer">節目頁面</a>）。</p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
     <entry>
         <title>意外</title>
         <author>
@@ -170,24 +189,6 @@
             <summary type="html">
                 <![CDATA[
                     <p>做了七八年的飼主衛教，每年也都會被公會邀請，針對飼主開設一些課程。講義改了無數次版，也講過各式各樣的內容，不過如果問筆者這麼多年下來對「衛教」印象最深刻的是什麼，腦中最先浮現的反而是以前在診間遇過的兩個中年大叔。</p>
-
-                ]]>
-            </summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>更好的人（二）</title>
-        <author>
-            <name>SYM</name>
-        </author>
-        <link href="https://togetoge.cc/geng-hao-de-rener/"/>
-        <id>https://togetoge.cc/geng-hao-de-rener/</id>
-            <category term="隨筆文章"/>
-
-        <updated>2026-10-28T16:52:48+09:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    <p>筆者受到一個老套的觀念「Identity-based habits （以身分認同為基礎的行為改變／習慣建立）」的啟發，將它依照自己的理解拆成兩個部分實踐之後，在體重控制上得到了相當可觀的成效。</p>
 
                 ]]>
             </summary>
