@@ -3,12 +3,31 @@
     <title>點擊此處返回首頁</title>
     <link href="https://togetoge.cc/feed.xml" rel="self" />
     <link href="https://togetoge.cc" />
-    <updated>2026-12-02T23:18:02+09:00</updated>
+    <updated>2026-12-08T20:50:59+09:00</updated>
     <author>
         <name>SYM</name>
     </author>
     <id>https://togetoge.cc</id>
 
+    <entry>
+        <title>一段青春</title>
+        <author>
+            <name>SYM</name>
+        </author>
+        <link href="https://togetoge.cc/yi-duan-qing-chun/"/>
+        <id>https://togetoge.cc/yi-duan-qing-chun/</id>
+            <category term="隨筆文章"/>
+
+        <updated>2026-12-08T20:50:59+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p>2026/11/28</p>
+<p>麻枝准老師永遠離我們而去了。</p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
     <entry>
         <title>更好的人（七）</title>
         <author>
@@ -171,25 +190,6 @@
             <summary type="html">
                 <![CDATA[
                     Blog更新實裝日文版，在左邊side bar以及各篇文章可以切換語言。 先用助手翻譯後大致校對了一輪，後續若有Bug或是翻譯錯誤部分再慢慢修。 沒有助手不知道日子該怎麼過了。感謝科技的力量。 接下來挑戰試著實裝留言板機能看看！
-                ]]>
-            </summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>衛教（一）</title>
-        <author>
-            <name>SYM</name>
-        </author>
-        <link href="https://togetoge.cc/wei-jiaoyi/"/>
-        <id>https://togetoge.cc/wei-jiaoyi/</id>
-            <category term="隨筆文章"/>
-            <category term="醫療知識"/>
-
-        <updated>2026-10-31T23:43:34+09:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    <p>做了七八年的飼主衛教，每年也都會被公會邀請，針對飼主開設一些課程。講義改了無數次版，也講過各式各樣的內容，不過如果問筆者這麼多年下來對「衛教」印象最深刻的是什麼，腦中最先浮現的反而是以前在診間遇過的兩個中年大叔。</p>
-
                 ]]>
             </summary>
         <content></content>
