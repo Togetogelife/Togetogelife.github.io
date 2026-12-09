@@ -3,12 +3,30 @@
     <title>點擊此處返回首頁</title>
     <link href="https://togetoge.cc/feed.xml" rel="self" />
     <link href="https://togetoge.cc" />
-    <updated>2026-12-08T20:58:34+09:00</updated>
+    <updated>2026-12-09T21:36:22+09:00</updated>
     <author>
         <name>SYM</name>
     </author>
     <id>https://togetoge.cc</id>
 
+    <entry>
+        <title>更好的人（八）・面具（二）</title>
+        <author>
+            <name>SYM</name>
+        </author>
+        <link href="https://togetoge.cc/geng-hao-de-renbamian-juer/"/>
+        <id>https://togetoge.cc/geng-hao-de-renbamian-juer/</id>
+            <category term="隨筆文章"/>
+
+        <updated>2026-12-09T21:36:22+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <p>想不到一篇文章可以同時用在兩個系列文吧。<br><br>應該是數個月以前，可能是今年七月的事了吧。<br>那天筆者與關係較好的日本客戶有約吃飯，客戶表示會有兩位私下的好友一同參加。</p>
+
+                ]]>
+            </summary>
+        <content></content>
+    </entry>
     <entry>
         <title>一段青春</title>
         <author>
@@ -173,23 +191,6 @@
                 <![CDATA[
                     <p>昨天（11/3）是<a href="https://togetoge.cc/he-wei-wu-ci-you-ci/">川崎第一女團無刺有刺</a>Live〈<a href="https://girls-band-cry.com/live/post-21.html" target="_blank" rel="noopener noreferrer">赤色の響祭</a>〉的公演日。<br><br>由於一整天都沉浸在餘韻之中，原本想說乾脆來個「作者外出取材，本週休刊一次」，不過既然都說好每週三更新了，至少也先遵守約定一個月再偷懶吧。（喂</p>
 
-                ]]>
-            </summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>Blog新增日文版</title>
-        <author>
-            <name>SYM</name>
-        </author>
-        <link href="https://togetoge.cc/xin-zeng-ri-wen-ye-mian/"/>
-        <id>https://togetoge.cc/xin-zeng-ri-wen-ye-mian/</id>
-            <category term="公告?"/>
-
-        <updated>2026-11-02T22:03:55+09:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Blog更新實裝日文版，在左邊side bar以及各篇文章可以切換語言。 先用助手翻譯後大致校對了一輪，後續若有Bug或是翻譯錯誤部分再慢慢修。 沒有助手不知道日子該怎麼過了。感謝科技的力量。 接下來挑戰試著實裝留言板機能看看！
                 ]]>
             </summary>
         <content></content>

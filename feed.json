@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://togetoge.cc/geng-hao-de-renbamian-juer/",
+            "url": "https://togetoge.cc/geng-hao-de-renbamian-juer/",
+            "title": "更好的人（八）・面具（二）",
+            "summary": "<p>想不到一篇文章可以同時用在兩個系列文吧。<br><br>應該是數個月以前，可能是今年七月的事了吧。<br>那天筆者與關係較好的日本客戶有約吃飯，客戶表示會有兩位私下的好友一同參加。</p>\n",
+            "author": {
+                "name": "SYM"
+            },
+            "tags": [
+                   "隨筆文章"
+            ],
+            "date_published": "2026-12-09T21:36:22+09:00",
+            "date_modified": "2026-12-09T21:36:22+09:00"
+        },
+        {
             "id": "https://togetoge.cc/yi-duan-qing-chun/",
             "url": "https://togetoge.cc/yi-duan-qing-chun/",
             "title": "一段青春",
@@ -135,20 +149,6 @@
             ],
             "date_published": "2026-11-04T15:20:14+09:00",
             "date_modified": "2026-11-04T23:34:40+09:00"
-        },
-        {
-            "id": "https://togetoge.cc/xin-zeng-ri-wen-ye-mian/",
-            "url": "https://togetoge.cc/xin-zeng-ri-wen-ye-mian/",
-            "title": "Blog新增日文版",
-            "summary": "Blog更新實裝日文版，在左邊side bar以及各篇文章可以切換語言。 先用助手翻譯後大致校對了一輪，後續若有Bug或是翻譯錯誤部分再慢慢修。 沒有助手不知道日子該怎麼過了。感謝科技的力量。 接下來挑戰試著實裝留言板機能看看！",
-            "author": {
-                "name": "SYM"
-            },
-            "tags": [
-                   "公告?"
-            ],
-            "date_published": "2026-11-02T22:03:55+09:00",
-            "date_modified": "2026-11-02T22:13:45+09:00"
         }
     ]
 }
